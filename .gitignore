@@ -1,0 +1,17 @@
+# 运行时下载的字体（由 ensure_font.py 自动拉取，不入库）
+assets/fonts/
+
+# 渲染输出（封面图，不入库）
+output/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 运行时生成的字体偏好（用户本地记忆）
+config/preferences.json
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
